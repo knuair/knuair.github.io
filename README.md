@@ -13,6 +13,7 @@ Plain static HTML/CSS/JS with no build step. Pushing to `main` publishes the sit
 | Add a student's homepage link | `data/student-profiles.json` | `python3 scripts/render-student-links.py` |
 | Add a student | a card in `people/student/index.html` with the name between `<!-- profile: Name -->` and `<!-- /profile: Name -->`, plus an entry in `data/student-profiles.json` | `python3 scripts/render-student-links.py` |
 | Write a news post | copy a folder in `news/`, then list it in `news/index.html` (and its `total` count), the latest news on the home page, and `sitemap-0.xml` | — |
+| Add a project page | a self-contained folder in `project/` (see `project/gradorient/`), then a card in `project/index.html` and its URL in `sitemap-0.xml` | — |
 
 Commit the JSON together with the HTML the script regenerates.
 
