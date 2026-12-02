@@ -32,6 +32,10 @@
     ],
     "resources": [
       {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2611.04616"
+      },
+      {
         "label": "Project",
         "url": "https://knuair.github.io/project/gradorient/",
         "new_tab": false
