@@ -1,5 +1,50 @@
 [
   {
+    "id": "paper-forgerycues",
+    "code": "C17",
+    "type": "international-conference",
+    "group": "lab",
+    "year": 2027,
+    "title": "Can we focus on Forgery Cues?: Weighted Token Aggregation and Prompt Optimization for Deepfake Detection",
+    "authors": [
+      {
+        "name": "Seunghyun Kim",
+        "lab_member": true
+      },
+      {
+        "name": "Minyoung Jeon",
+        "lab_member": true
+      },
+      {
+        "name": "Juheon Park",
+        "lab_member": true
+      },
+      {
+        "name": "Junyong Jang",
+        "lab_member": true
+      },
+      {
+        "name": "Jaehyup Lee",
+        "lab_member": true
+      }
+    ],
+    "venue": "AAAI 2027 · Accepted",
+    "topics": [
+      "Image & video"
+    ],
+    "resources": [
+      {
+        "label": "Project",
+        "url": "https://knuair.github.io/ForgeryCues_site/",
+        "new_tab": false
+      }
+    ],
+    "search_aliases": [
+      "ForgeryCues",
+      "AAAI Conference on Artificial Intelligence"
+    ]
+  },
+  {
     "id": "paper-gradorient",
     "code": "C16",
     "type": "international-conference",
