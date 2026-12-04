@@ -12,6 +12,7 @@ from urllib.parse import urlparse
 CATEGORIES = {
     "international-conference": "International Conference",
     "international-journal": "International Journal",
+    "preprint": "Preprint",
 }
 GROUPS = {"lab": "AIR Lab", "prior": "Earlier work"}
 ARCHIVE_SLOT = re.compile(r"<!-- publications -->.*?<!-- /publications -->", re.S)
@@ -119,19 +120,27 @@ def update_filters(source, records):
     props = json.loads(html.unescape(props_match[1]))
     years = sorted({paper["year"] for paper in records}, reverse=True)
     props["years"] = [1, [[0, year] for year in years]]
+    props["categories"] = [
+        1, [[0, {"value": [0, value], "label": [0, label]}] for value, label in CATEGORIES.items()]
+    ]
     props["total"] = [0, len(records)]
     encoded = html.escape(json.dumps(props, ensure_ascii=False, separators=(",", ":")))
     component = component[:props_match.start(1)] + encoded + component[props_match.end(1):]
-    year_id = re.search(r'<label for="([^"]+)">Year</label>', component)[1]
-    options = '<option value="all" selected="">All years</option>' + "".join(
-        f'<option value="{year}">{year}</option>' for year in years
+    selects = (
+        ("Year", "All years", [(year, year) for year in years]),
+        ("Category", "All categories", CATEGORIES.items()),
     )
-    component, count = re.subn(
-        r'(<select\b[^>]*id="' + re.escape(year_id) + r'"[^>]*>).*?(</select>)',
-        lambda match: match[1] + options + match[2], component, flags=re.S,
-    )
-    if count != 1:
-        raise ValueError("Missing Publications year filter")
+    for name, everything, choices in selects:
+        select_id = re.search(rf'<label for="([^"]+)">{name}</label>', component)[1]
+        options = f'<option value="all" selected="">{everything}</option>' + "".join(
+            f'<option value="{value}">{label}</option>' for value, label in choices
+        )
+        component, count = re.subn(
+            r'(<select\b[^>]*id="' + re.escape(select_id) + r'"[^>]*>).*?(</select>)',
+            lambda match: match[1] + options + match[2], component, flags=re.S,
+        )
+        if count != 1:
+            raise ValueError(f"Missing Publications {name.lower()} filter")
     component, count = re.subn(
         r'<p aria-live="polite">.*?</p>',
         f'<p aria-live="polite">{len(records)}<!-- --> <!-- -->publications</p>',

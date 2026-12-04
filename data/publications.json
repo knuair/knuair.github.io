@@ -91,6 +91,86 @@
     ]
   },
   {
+    "id": "paper-vad-sparse-features",
+    "code": "U2",
+    "type": "preprint",
+    "group": "lab",
+    "year": 2026,
+    "title": "The Good, the Bad, and the Spurious: Interpreting and Editing Sparse Features in Vision-Language Models for Video Anomaly Detection",
+    "authors": [
+      {
+        "name": "Juheon Park",
+        "lab_member": true
+      },
+      {
+        "name": "Hankyul Jo",
+        "lab_member": true
+      },
+      {
+        "name": "Haedong Jeong"
+      },
+      {
+        "name": "Jaehyup Lee",
+        "lab_member": true
+      }
+    ],
+    "venue": "arXiv 2026",
+    "topics": [
+      "Image & video",
+      "Reliable learning"
+    ],
+    "resources": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2612.05272"
+      }
+    ]
+  },
+  {
+    "id": "paper-cab-ood",
+    "code": "U1",
+    "type": "preprint",
+    "group": "lab",
+    "year": 2026,
+    "title": "Cross-Annotation Bootstrapping for Weakly Supervised Oriented Object Detection",
+    "authors": [
+      {
+        "name": "Junyong Jang",
+        "lab_member": true
+      },
+      {
+        "name": "Jeonggeun Kim"
+      },
+      {
+        "name": "Hyun-Ho Kim"
+      },
+      {
+        "name": "Sung-Ho Bae"
+      },
+      {
+        "name": "Jaehyup Lee",
+        "lab_member": true
+      }
+    ],
+    "venue": "arXiv 2026",
+    "topics": [
+      "Remote sensing"
+    ],
+    "resources": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2612.05327"
+      },
+      {
+        "label": "Project",
+        "url": "https://givingdragon.github.io/CAB-OOD_site/"
+      }
+    ],
+    "search_aliases": [
+      "CAB-OOD"
+    ]
+  },
+  {
     "id": "paper-compmvr",
     "code": "C15",
     "type": "international-conference",
