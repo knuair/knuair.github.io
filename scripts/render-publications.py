@@ -43,7 +43,7 @@ def load_publications(root):
         for author in paper["authors"]:
             if not isinstance(author["name"], str) or not author["name"].strip():
                 raise ValueError(f"Missing author name: {paper_id}")
-            for flag in ("lab_member", "equal_contribution"):
+            for flag in ("lab_member", "equal_contribution", "co_corresponding"):
                 if flag in author and type(author[flag]) is not bool:
                     raise ValueError(f"Author {flag} must be boolean: {paper_id}")
         for field in ("topics", "search_aliases"):
@@ -68,6 +68,8 @@ def render_author(author):
     name = html.escape(author["name"])
     if author.get("equal_contribution"):
         name += '<sup title="Equal contribution" aria-label="Equal contribution">*</sup>'
+    if author.get("co_corresponding"):
+        name += '<sup title="Co-corresponding author" aria-label="Co-corresponding author">†</sup>'
     return f"<strong>{name}</strong>" if author.get("lab_member") else name
 
 
