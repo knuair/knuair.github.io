@@ -292,6 +292,9 @@
   gap: 0 10px;
   padding-right: 32px;
 }
+.home-news .news-list > .news-item:nth-child(n+6) {
+  display: none;
+}
 .home-news .news-item > div {
   display: contents;
 }
