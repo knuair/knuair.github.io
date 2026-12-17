@@ -6,8 +6,8 @@
   --accent: #265b99;
   --surface: #f6f8fb;
   --shell: min(1280px, calc(100% - 64px));
-  --header-gutter: clamp(32px, 3vw, 48px);
-  --header-height: 96px;
+  --header-height: 80px;
+  --header-width: min(1100px, 90%);
 }
 
 body {
@@ -19,20 +19,24 @@ main {
 a {
   text-underline-offset: 4px;
 }
-/* The header spans the viewport independently of the reading-width shell. */
+/* The navigation keeps the homepage palette and width on every page. */
 .site-header {
+  --ink: #121d31;
+  --muted: #586478;
+  --line: #dfe5ef;
+  --accent: #1957d7;
   background: #fffffff5;
   border-bottom: 1px solid var(--line);
 }
 .site-header__inner {
-  width: calc(100% - 2 * var(--header-gutter));
+  width: var(--header-width);
   min-height: calc(var(--header-height) - 1px);
   border-bottom: 0;
 }
 .wordmark {
-  gap: 12px;
+  gap: 10px;
   font-size: 28px;
-  letter-spacing: -0.03em;
+  letter-spacing: -0.04em;
   flex-shrink: 0;
 }
 .wordmark__glyph {
@@ -45,8 +49,8 @@ a {
 }
 .desktop-nav {
   gap: clamp(28px, 3vw, 44px);
-  font-size: 20px;
-  font-weight: 700;
+  font-size: 17px;
+  font-weight: 570;
 }
 .desktop-nav > a,
 .nav-dropdown summary {
@@ -498,10 +502,6 @@ a {
   .people-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
-  :root {
-    --header-gutter: 32px;
-    --header-height: 80px;
-  }
   .wordmark {
     font-size: 24px;
   }
@@ -516,7 +516,7 @@ a {
   .mobile-nav__panel {
     top: var(--header-height);
     max-height: calc(100dvh - var(--header-height));
-    padding-inline: var(--header-gutter);
+    padding-inline: 32px;
     font-size: 17px;
     font-weight: 600;
   }
@@ -533,8 +533,11 @@ a {
 @media (width <= 720px) {
   :root {
     --shell: calc(100% - 40px);
-    --header-gutter: 20px;
-    --header-height: 72px;
+    --header-width: calc(100% - 40px);
+    --header-height: 68px;
+  }
+  .mobile-nav__panel {
+    padding-inline: 20px;
   }
   .wordmark {
     font-size: 22px;
@@ -694,6 +697,10 @@ a {
 }
 .person-card__homepage svg { display: block; }
 
+@media (width <= 350px) {
+  :root { --header-width: calc(100% - 28px); }
+}
+
 /* Reading comfort across long records and compact cards. */
 .professor-profile__body > p:first-child { max-width: 72ch; }
 .professor-profile__body li,
@@ -707,11 +714,10 @@ a {
 @media (min-width: 1600px) {
   :root {
     --shell: min(1200px, calc(100% - 64px));
-    --header-height: 88px;
   }
   .wordmark { font-size: 26px; }
   .wordmark__glyph { width: 35px; height: 35px; }
-  .desktop-nav { font-size: 19px; gap: 38px; }
+  .desktop-nav { gap: 38px; }
   .lab-intro { padding-block: 136px 50px; }
   .home-section { padding-block: 54px; }
   .home-section__heading h2 { font-size: 23px; }
