@@ -1,5 +1,92 @@
 [
   {
+    "id": "paper-instapoint",
+    "code": "C19",
+    "type": "international-conference",
+    "group": "lab",
+    "year": 2027,
+    "title": "Different Instances, Different Supervision: Instance-Adaptive Point-Supervised Oriented Object Detection",
+    "authors": [
+      {
+        "name": "Junyong Jang",
+        "lab_member": true,
+        "equal_contribution": true
+      },
+      {
+        "name": "Juheon Park",
+        "lab_member": true,
+        "equal_contribution": true
+      },
+      {
+        "name": "Sung-Ho Bae"
+      },
+      {
+        "name": "Jaehyup Lee",
+        "lab_member": true
+      }
+    ],
+    "venue": "ICLR 2027 · Accepted",
+    "topics": [
+      "Remote sensing"
+    ],
+    "resources": [
+      {
+        "label": "Project",
+        "url": "https://knuair.github.io/InstaPoint_site/",
+        "new_tab": false
+      }
+    ],
+    "search_aliases": [
+      "International Conference on Learning Representations"
+    ]
+  },
+  {
+    "id": "paper-span-inr",
+    "code": "C18",
+    "type": "international-conference",
+    "group": "lab",
+    "year": 2027,
+    "title": "SPAN-INR: Spatial Assignment Networks for Deep Sinusoidal Implicit Representations",
+    "authors": [
+      {
+        "name": "Ali Haider"
+      },
+      {
+        "name": "Euijune Lee"
+      },
+      {
+        "name": "Muhammad Mutti Ur Rehman"
+      },
+      {
+        "name": "Muhammad Asaad Cheema"
+      },
+      {
+        "name": "Caiyan Qin"
+      },
+      {
+        "name": "Chaoning Zhang"
+      },
+      {
+        "name": "Sungyoung Lee"
+      },
+      {
+        "name": "Jaehyup Lee",
+        "lab_member": true
+      },
+      {
+        "name": "Sung-Ho Bae"
+      }
+    ],
+    "venue": "ICLR 2027 · Accepted",
+    "topics": [
+      "Implicit representations"
+    ],
+    "resources": [],
+    "search_aliases": [
+      "International Conference on Learning Representations"
+    ]
+  },
+  {
     "id": "paper-forgerycues",
     "code": "C17",
     "type": "international-conference",
