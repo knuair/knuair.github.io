@@ -18,11 +18,13 @@
         "equal_contribution": true
       },
       {
-        "name": "Sung-Ho Bae"
+        "name": "Sung-Ho Bae",
+        "co_corresponding": true
       },
       {
         "name": "Jaehyup Lee",
-        "lab_member": true
+        "lab_member": true,
+        "co_corresponding": true
       }
     ],
     "venue": "ICLR 2027 · Accepted",
@@ -71,10 +73,12 @@
       },
       {
         "name": "Jaehyup Lee",
-        "lab_member": true
+        "lab_member": true,
+        "co_corresponding": true
       },
       {
-        "name": "Sung-Ho Bae"
+        "name": "Sung-Ho Bae",
+        "co_corresponding": true
       }
     ],
     "venue": "ICLR 2027 · Accepted",
