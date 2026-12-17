@@ -311,12 +311,6 @@
 .home-news h3 {
   width: 100%;
 }
-.home-news article.news-item {
-  padding-right: 0;
-}
-.home-news article.news-item:hover h3 {
-  color: inherit;
-}
 .home-news .news-item__arrow {
   position: absolute;
   top: 23px;
