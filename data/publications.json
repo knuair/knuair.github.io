@@ -311,14 +311,17 @@
         "name": "EunHye Jeong"
       },
       {
-        "name": "Soo Ye Kim"
+        "name": "Soo Ye Kim",
+        "co_corresponding": true
       },
       {
         "name": "Jaehyup Lee",
-        "lab_member": true
+        "lab_member": true,
+        "co_corresponding": true
       },
       {
-        "name": "Sang-hyo Park"
+        "name": "Sang-hyo Park",
+        "co_corresponding": true
       }
     ],
     "venue": "SIGGRAPH Asia 2026 · Accepted",
@@ -361,14 +364,17 @@
         "name": "Gahyeon Kim"
       },
       {
-        "name": "Soo Ye Kim"
+        "name": "Soo Ye Kim",
+        "co_corresponding": true
       },
       {
         "name": "Jaehyup Lee",
-        "lab_member": true
+        "lab_member": true,
+        "co_corresponding": true
       },
       {
-        "name": "Sang-hyo Park"
+        "name": "Sang-hyo Park",
+        "co_corresponding": true
       }
     ],
     "venue": "BMVC 2026 · Accepted",
@@ -487,13 +493,16 @@
       },
       {
         "name": "Jaehyup Lee",
-        "lab_member": true
+        "lab_member": true,
+        "co_corresponding": true
       },
       {
-        "name": "Soo Ye Kim"
+        "name": "Soo Ye Kim",
+        "co_corresponding": true
       },
       {
-        "name": "Munchurl Kim"
+        "name": "Munchurl Kim",
+        "co_corresponding": true
       }
     ],
     "venue": "CVPR 2026",
@@ -534,10 +543,12 @@
       },
       {
         "name": "Jaehyup Lee",
-        "lab_member": true
+        "lab_member": true,
+        "co_corresponding": true
       },
       {
-        "name": "Munchurl Kim"
+        "name": "Munchurl Kim",
+        "co_corresponding": true
       }
     ],
     "venue": "IEEE TCSVT 2026",
@@ -819,10 +830,12 @@
       },
       {
         "name": "Jaehyup Lee",
-        "lab_member": true
+        "lab_member": true,
+        "co_corresponding": true
       },
       {
-        "name": "Munchurl Kim"
+        "name": "Munchurl Kim",
+        "co_corresponding": true
       }
     ],
     "venue": "ICCV 2025",
@@ -863,10 +876,12 @@
       },
       {
         "name": "Jaehyup Lee",
-        "lab_member": true
+        "lab_member": true,
+        "co_corresponding": true
       },
       {
-        "name": "Munchurl Kim"
+        "name": "Munchurl Kim",
+        "co_corresponding": true
       }
     ],
     "venue": "CVPR 2025",
@@ -907,10 +922,12 @@
       },
       {
         "name": "Jaehyup Lee",
-        "lab_member": true
+        "lab_member": true,
+        "co_corresponding": true
       },
       {
-        "name": "Munchurl Kim"
+        "name": "Munchurl Kim",
+        "co_corresponding": true
       }
     ],
     "venue": "CVPR 2025",
