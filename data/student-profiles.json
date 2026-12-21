@@ -1,38 +1,56 @@
 [
   {
     "name": "Seunghyun Kim",
-    "homepage": ""
+    "research_interests": ["Deepfake Detection", "Remote Sensing"],
+    "homepage": "",
+    "since": 2024
   },
   {
     "name": "Juheon Park",
-    "homepage": ""
+    "research_interests": ["Object Detection", "Video Analysis"],
+    "homepage": "",
+    "since": 2024
   },
   {
     "name": "Narisbekova Nazmi",
-    "homepage": ""
+    "research_interests": ["Anomaly Detection"],
+    "homepage": "",
+    "since": 2025
   },
   {
     "name": "Sungwoo Choi",
-    "homepage": ""
+    "research_interests": ["Computer Vision"],
+    "homepage": "",
+    "since": 2025
   },
   {
     "name": "Minyoung Jeon",
-    "homepage": ""
+    "research_interests": ["Super-Resolution", "Image Translation"],
+    "homepage": "",
+    "since": 2024
   },
   {
     "name": "Junyong Jang",
-    "homepage": "https://givingdragon.github.io/"
+    "research_interests": ["Remote Sensing", "Object Detection"],
+    "homepage": "https://givingdragon.github.io/",
+    "since": 2025
   },
   {
     "name": "Hankyul Jo",
-    "homepage": "https://hnkyul.github.io/"
+    "research_interests": ["Video Anomaly Detection", "Deepfake Detection"],
+    "homepage": "https://hnkyul.github.io/",
+    "since": 2026
   },
   {
     "name": "Arin Koo",
-    "homepage": ""
+    "research_interests": ["Computer Vision"],
+    "homepage": "",
+    "since": 2026
   },
   {
     "name": "Dayeon Shin",
-    "homepage": ""
+    "research_interests": ["Computer Vision"],
+    "homepage": "",
+    "since": 2026
   }
 ]

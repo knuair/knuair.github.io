@@ -672,31 +672,6 @@ a {
 .gallery-empty { min-height: 34vh; }
 .gallery-empty p { margin: 0; color: #666; font-size: 20px; line-height: 1.6; }
 
-/* Student homepages: a globe beside the plain-text name. */
-.person-card__name {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-}
-.person-card__homepage {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  flex: 0 0 26px;
-  width: 26px;
-  height: 26px;
-  color: var(--muted);
-  text-decoration: none;
-  border-radius: 4px;
-}
-.person-card__homepage:hover { color: var(--accent); }
-.person-card__homepage:focus-visible {
-  color: var(--accent);
-  outline: 2px solid currentColor;
-  outline-offset: 2px;
-}
-.person-card__homepage svg { display: block; }
-
 @media (width <= 350px) {
   :root { --header-width: calc(100% - 28px); }
 }

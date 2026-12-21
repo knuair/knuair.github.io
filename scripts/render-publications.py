@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Render Publications and News from the same publication objects and card function."""
+"""Refresh Publications, News and student paper links from the shared publication data."""
 
 import argparse
 import html
@@ -7,6 +7,8 @@ import json
 from pathlib import Path
 import re
 from urllib.parse import urlparse
+
+from student_profiles import render_student_page
 
 
 CATEGORIES = {
@@ -207,13 +209,14 @@ def render_pages(root):
                     raise ValueError(f"Expected one HTML head: {page}")
                 after = after.replace("</head>", f'<link rel="stylesheet" href="{href}"></head>')
         pages.append((page, before, after))
+    pages.append(render_student_page(root, records))
     return pages
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--root", type=Path, default=Path(__file__).resolve().parents[1])
-    parser.add_argument("--check", action="store_true", help="Fail when either page needs regeneration")
+    parser.add_argument("--check", action="store_true", help="Fail when any page needs regeneration")
     args = parser.parse_args()
     try:
         pages = render_pages(args.root)
@@ -224,8 +227,8 @@ def main():
         if changed:
             for page, _ in changed:
                 print(f"Out of date: {page.relative_to(args.root)}")
-            parser.exit(1, "Run render-publications.py to update Publications and News together.\n")
-        print(f"Verified shared publication cards on {len(pages)} pages.")
+            parser.exit(1, "Run render-publications.py to update Publications, News and Students.\n")
+        print(f"Verified publication cards and links on {len(pages)} pages.")
     else:
         for page, after in changed:
             page.write_text(after)

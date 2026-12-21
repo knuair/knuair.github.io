@@ -23,3 +23,16 @@
     font-size: 16px;
   }
 }
+
+/* Identify the linked paper when arriving from a student or homepage link. */
+.publication-list .publication-card:target .publication-card__content {
+  position: relative;
+}
+.publication-list .publication-card:target .publication-card__content::before {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 -12px;
+  width: 3px;
+  border-radius: 2px;
+  background: var(--accent);
+}
